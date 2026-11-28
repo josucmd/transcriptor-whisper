@@ -1,0 +1,11 @@
+# Reglas de corrección: "regex de Python => reemplazo", una por línea, se aplican en orden.
+# Correction rules: one "python regex => replacement" per line, applied in order.
+# armar.py lista al final las reglas que no coincidieron con nada.
+
+# Términos técnicos que Whisper suele escribir mal
+\b[Oo]du\b => Odoo
+\b[Pp]ost ?gres ?[Ee]s ?[Qq]u?[Ee]l\b => PostgreSQL
+\b[Ff]ast ?[Aa][Pp][Ii]\b => FastAPI
+
+# Muletillas repetidas
+\b(?:este,? ){2,} => este,

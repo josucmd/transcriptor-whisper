@@ -1,0 +1,17 @@
+# datos: nunca subir grabaciones ni transcripciones
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.m4a
+*.mp3
+*.wav
+*.ogg
+*.flac
+*.docx
+json/
+salida/
+*.tmp
+__pycache__/
+.venv/
+.env
